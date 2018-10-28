@@ -1,3 +1,5 @@
+# NOT USED - ARCHIVED
+
 Welcome to the ICARUS Scout Wiki.  This wiki serves as an overview of the Scout Robot.
 
 The Scout is a small robot tracked platform with a articulated bucket capable of lifting small objects and a sensor suite package with a variety of sensors to inform the robot about its environment.
